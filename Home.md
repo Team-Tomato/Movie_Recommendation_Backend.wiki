@@ -7,6 +7,12 @@
 
 &nbsp;&nbsp; Using cosine similarity, the model suggests movies based on the content. It's a kind of content-based movie recommendation. Data was collected from an external service provider using the scripts written in the [Data Collector](https://github.com/Team-Tomato/Movie_Recommendation_Backend/tree/master/Data%20Collecter) folder. Data are fed to the Flask server, express server which was deployed in glitch will consume the flask server 3 API's and send responses to the G action requests.  
 
+### [To do](https://github.com/Team-Tomato/Movie_Recommendation_Backend/wiki/Home/_edit#to-do)
+- [ ] Collect all movie data from 2000 to 2020
+- [ ] Convert to Js model using Tensorflow
+- [ ] Improve the recommender core system to colloborative system
+
+
 ### [Useful links](https://github.com/Team-Tomato/Movie_Recommendation_Backend/wiki/Home/_edit#useful-links)
 * [Glitch deployed URL](https://glitch.com/~movie-recommendation-system)
 * Glitch and G Action console can be accessed from teamtomato.dev@gmail.com
