@@ -1,1 +1,3 @@
-Welcome to the Movie Recommendation Backend wiki!
+# Welcome to the Movie Recommendation Backend wiki!
+### System Architecture
+
